@@ -1,0 +1,13 @@
+name = "Iron Age Furniture"
+filename = "iron-age-furniture-0.4.3.120011.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9DsXFooq/versions/AaVqE5V9/iron-age-furniture-0.4.3.120011.jar"
+hash-format = "sha512"
+hash = "bb6d41657a868d27060888eebe87d0d0c350200a5772df95f3e4f6d04aa13f71349a5e5319e07da778921f0448a338c796fd539f1e879d3a3008a6fba6dc2605"
+
+[update]
+[update.modrinth]
+mod-id = "9DsXFooq"
+version = "AaVqE5V9"

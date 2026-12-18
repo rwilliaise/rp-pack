@@ -3,11 +3,6 @@ filename = "eqlib-1.0.6.jar"
 side = "both"
 
 [download]
+url = "https://cookiecraftmods.com/projects/eqlib/download/38"
 hash-format = "sha1"
 hash = "1a23d757c5a4e57a066fc36b38192f65ebc2b9ac"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 10250116
-project-id = 1767050

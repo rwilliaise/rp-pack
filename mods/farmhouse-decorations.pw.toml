@@ -3,11 +3,11 @@ filename = "fdm-2.0.0-forge-1.20.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "3f68c9be50e3c57845d7140eb246535028795d0b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/fRCEQtWX/versions/VZ2H9DhA/fdm-2.0.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "ac314ddd65d471e81cf18e7b11b026ffe543fcaa8d2f7ca0395f2dd528eb349412b9e9102f33433969726f71593230f832b6b559a3c172c89f11dc4a8487d1fe"
 
 [update]
-[update.curseforge]
-file-id = 10256319
-project-id = 1196368
+[update.modrinth]
+mod-id = "fRCEQtWX"
+version = "VZ2H9DhA"
