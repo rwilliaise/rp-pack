@@ -1,0 +1,13 @@
+name = "Mizuno's x Farmer's Delight"
+filename = "Mizuno's x Farmer's Delight 1.5.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3d50862c09a0f368053ff16348494742bff48069"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8323357
+project-id = 1383048

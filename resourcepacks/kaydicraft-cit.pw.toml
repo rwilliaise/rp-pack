@@ -1,0 +1,13 @@
+name = "Kaydicraft CIT"
+filename = "kaydicraft1.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/r2cvMtaD/versions/nNbrcXZU/kaydicraft1.4.zip"
+hash-format = "sha512"
+hash = "1f09f103dc64829cc8add55f472033798a475351c32b769aa05b0997fbb4ef2c3b7da5f8a07e4817ebf26348956b818c6ad9d4f547cde3ba7ca16cfed6208941"
+
+[update]
+[update.modrinth]
+mod-id = "r2cvMtaD"
+version = "nNbrcXZU"

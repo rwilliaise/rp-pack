@@ -1,0 +1,13 @@
+name = "Farmhouse Decorations"
+filename = "fdm-2.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3f68c9be50e3c57845d7140eb246535028795d0b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10256319
+project-id = 1196368

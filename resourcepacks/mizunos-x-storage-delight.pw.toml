@@ -1,0 +1,13 @@
+name = "Mizuno's x Storage Delight"
+filename = "Mizuno's x Storage Delight 1.4.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f38c6480c53fde856539aa81254f58f3f75ef05d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8372502
+project-id = 1385392

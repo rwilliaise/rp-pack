@@ -1,0 +1,13 @@
+name = "Modern Mizuno's"
+filename = "Modern Mizunos v0.5.2.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f9aed90e62130d9f26d2f254a1d4b44053279ed5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7781871
+project-id = 1177708

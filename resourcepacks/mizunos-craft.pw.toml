@@ -1,0 +1,8 @@
+name = "Mizuno's 16 Craft JE CIT"
+filename = "Mizunos 16 Craft JE CIT_1.20.1-1.0_230720.zip"
+side = "client"
+
+[download]
+url = "https://download2292.mediafire.com/qgl0rrr7k31gUYK2Lo8nlZOXNbYczQ6Ez67fo2Z0IJCZG3i23IdVmXEwDHFESb8A8_gAtVmJAk8SXdJci3O_MTjB0cNLdFecGg-Tdkic_fjANUzpaVNGX_j0Jd_YZRFt6vdYXi5QP_2p4lInVqyS1xD_N7slbOWorGS3pLO-KqlS/0zjk33x1i187la9/Mizuno%5C%27s+16+Craft+JE+CIT_1.20.1-1.0_230720.zip"
+hash-format = "sha512"
+hash = "57740b9a51a6c273ac4821d673c67c9d3b4c7168882fee2840bc3270fec805fd695333646062da00db54efc3146f4bfbf1a2c15778b1e8b8c1296e923af25d21"

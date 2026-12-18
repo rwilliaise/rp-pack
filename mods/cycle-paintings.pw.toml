@@ -1,0 +1,13 @@
+name = "Cycle Paintings"
+filename = "cyclepaintings-1.20.1-5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "736e7f1309ead94cde75975efa041e63fd9dc9a9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9426898
+project-id = 345973

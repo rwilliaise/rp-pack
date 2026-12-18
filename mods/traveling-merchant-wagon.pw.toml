@@ -1,0 +1,13 @@
+name = "Traveling Merchant Wagon"
+filename = "tm_wagon-forge-1.20.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "59153d12e103b25133c877bdde3f9eefd4b862ef"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9643051
+project-id = 1728384
