@@ -1,0 +1,13 @@
+name = "RP Pack"
+author = "rwilliaise"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "721c015059c88a297e678ea876db19fcb5ef5b9b1ae221cd880da65d7a7d063a"
+
+[versions]
+forge = "47.4.29"
+minecraft = "1.20.1"
