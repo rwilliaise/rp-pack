@@ -1,12 +1,12 @@
 name = "RP Pack"
 author = "rwilliaise"
-version = "0.2.1"
+version = "0.2.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "51f0b94524c957bb3e2fb791d1ac10c994b99519a8e1b89ce021e4fc84dc4d02"
+hash = "3cd6bdc456da5dfce801dec130685e90e130b32b73173973185de3566ac08c78"
 
 [versions]
 forge = "47.4.29"
