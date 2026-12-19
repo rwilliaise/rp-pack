@@ -1,6 +1,6 @@
 name = "RP Pack"
 author = "rwilliaise"
-version = "0.1.4"
+version = "0.1.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
