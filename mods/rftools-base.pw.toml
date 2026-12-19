@@ -1,0 +1,13 @@
+name = "RFTools Base"
+filename = "rftoolsbase-1.20-5.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "28dbcb85af41539f9be1651c6f5cfd9db7fc808d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10108420
+project-id = 326041
