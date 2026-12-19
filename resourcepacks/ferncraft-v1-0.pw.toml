@@ -1,8 +1,0 @@
-name = "FernCraft"
-filename = "ferncraft-v1-0.zip"
-side = "client"
-
-[download]
-url = "https://download1590.mediafire.com/o0ug7doi7wegq6yxa85vCBFUiOQtTwL3zwgB3c7RvP7gKsGO8-IED4fhZAXOO9BUpqVV_Dua1nNBjPMeZdSFnHk9NMrnQ9yX5vqmAac6sYLhaVkS8lRipyMtYgTF0zWufrVvQ652DzDxyizEprJ0xuLUhkMqunt55iXLAXDhCeUQ/h1xfryue5nk4iga/ferncraft+v1.0.zip"
-hash-format = "sha512"
-hash = "609904c63b4d015f59518b8eb0a2f78845fd16dfa9490b9769c7e52276cc810788a4f37f474c2bd361769fc06a8c3f651e77abb24cfbdb5fd7d8a3d7561e730f"
