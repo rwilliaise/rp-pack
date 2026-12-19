@@ -1,8 +1,0 @@
-name = "Optifine"
-filename = "OptiFine_1.20.1_HD_U_I6.jar"
-side = "client"
-
-[download]
-url = "https://optifine.net/downloadx?f=OptiFine_1.20.1_HD_U_I6.jar&x=ff4481bc787d43583ff9b4106f59afd0"
-hash-format = "sha512"
-hash = "b368f969e32ce4d0c098794b3f65738d20ce53c25948197fbea2722b0ba931a1cb5eed46079211821bbfd2cda585991d3bebc17bb9e49db941649f9481fc06d9"
