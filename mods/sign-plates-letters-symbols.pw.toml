@@ -1,0 +1,13 @@
+name = "Sign Plates: Letters & Symbols"
+filename = "SignPlates-Forge-1.20.1-v1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6d4497b5258fd48eec034b69c367a38217750ba9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9342316
+project-id = 1493614
